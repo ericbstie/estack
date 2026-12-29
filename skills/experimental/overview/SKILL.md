@@ -3,6 +3,8 @@ name: overview
 description: Show the state of the project and every open thread, sorted so they can be closed quickly.
 user-invocable: true
 disable-model-invocation: true
+metadata:
+  internal: true
 ---
 # Overview
 

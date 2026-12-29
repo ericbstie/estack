@@ -3,6 +3,8 @@ name: concise
 description: Write concisely.
 user-invocable: true
 disable-model-invocation: true
+metadata:
+  internal: true
 ---
 Phrase your response like this:
 

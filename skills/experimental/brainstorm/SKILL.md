@@ -3,6 +3,8 @@ name: brainstorm
 description: Gather unstructured thoughts into a plan. Use when you are unsure how to proceed with a plan and don't want to commit to anything.
 disable-model-invocation: true
 user-invocable: true
+metadata:
+  internal: true
 ---
 
 The user has requested a brain storming session.
