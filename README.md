@@ -1,4 +1,4 @@
-# e-stack
+# estack
 
 Eric Bieszczad-Stie's LLM skills.
 
@@ -7,10 +7,10 @@ Eric Bieszczad-Stie's LLM skills.
 - `skills/experimental` - astral dream realm -> **in-practice testing** -> skills
 
 ```bash
-bunx skills add ericbstie/e-stack
+bunx skills add ericbstie/estack
 
 # Include experimental skills
-INSTALL_INTERNAL_SKILLS=1 bunx skills add ericbstie/e-stack
+INSTALL_INTERNAL_SKILLS=1 bunx skills add ericbstie/estack
 ```
 
 > I'm just a unified mutable myriad of impressions. Don't pin me to one snapshot of that, and blame unintential ignorance for what you disagree with. I'll assume the same about you. Deal? ;)
