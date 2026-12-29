@@ -19,6 +19,9 @@ Do not make changes to the code. Do not commit anything. Stop and await user inp
 ## Do the research yourself
 Look through the relevant repos (structure, READMEs, recent commits, open issues and pull requests) using the connected source-control tools. Don't ask the user for things you can find out yourself.
 
+## Verify the roadmap
+For larger tasks, have a subagent verify the draft roadmap against the codebase and look for issues you might face during implementation. Update the roadmap for genuine finds you agree with before presenting it.
+
 ## Style
 - Keep every section high-level. Leave out implementation details.
 - Be short and direct. Vary sentence length.
